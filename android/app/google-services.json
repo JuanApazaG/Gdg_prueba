@@ -1,0 +1,146 @@
+{
+  "project_info": {
+    "project_number": "567592938140",
+    "project_id": "gdgsucre-events",
+    "storage_bucket": "gdgsucre-events.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567592938140:android:baf8e2941dc9c6387bdb59",
+        "android_client_info": {
+          "package_name": "dev.armandohackcode.app_events"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "567592938140-3ec6nk7k6idqdcmntccd228415ugv273.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dev.armandohackcode.app_events",
+            "certificate_hash": "3eb6f3914aa4258a34eb950c909099d81b21b2a1"
+          }
+        },
+        {
+          "client_id": "567592938140-fk5eujm370r32bh3t0urqt2unn0q9itp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dev.armandohackcode.app_events",
+            "certificate_hash": "c90c5b4c564c4d6305984c694ecca6a35a990e45"
+          }
+        },
+        {
+          "client_id": "567592938140-hkb08gjpegmckq8u5292v180ujp7s13t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dev.armandohackcode.app_events",
+            "certificate_hash": "4712f7884d785d9ba8d7c9523605a966d841ae11"
+          }
+        },
+        {
+          "client_id": "567592938140-kds2643801ospq71tcu13mha0ncrdmdj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dev.armandohackcode.app_events",
+            "certificate_hash": "c515e98638549af050b81d1937446d8475bcc247"
+          }
+        },
+        {
+          "client_id": "567592938140-l7n06amuhl30bdvfhkojpktt0qdn9vhi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dev.armandohackcode.app_events",
+            "certificate_hash": "05873dbaa6243e0d515ad94b69777c8204151af3"
+          }
+        },
+        {
+          "client_id": "567592938140-rq7op3te06k7ve4erh6c45mtqa981stb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dev.armandohackcode.app_events",
+            "certificate_hash": "589b835048c165c7daa55c6159a607ff963acd5f"
+          }
+        },
+        {
+          "client_id": "567592938140-so319en32j6sfg5poagoan7p1n7de1ne.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dev.armandohackcode.app_events",
+            "certificate_hash": "e3c9d8473fcfb302efcd91952e5f40bdd24a88c6"
+          }
+        },
+        {
+          "client_id": "567592938140-hrje5fbbdfmfoitkvgf5dmef94ufk714.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFmLXwzsJdifnRz24SNntcNtR5-ndN3hI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "567592938140-351u07q5au44itdfv7nf31l7svocf0dm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "567592938140-c019sifcqm5hp1fm4og41qqdr2urqsm8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "dev.armandohackcode.gdgEvents"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567592938140:android:ae6d6eefff63e1cd7bdb59",
+        "android_client_info": {
+          "package_name": "dev.armandohackcode.gdg_events"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "567592938140-nta5fhils02fk51bih0vejgc5l61kthg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dev.armandohackcode.gdg_events",
+            "certificate_hash": "3eb6f3914aa4258a34eb950c909099d81b21b2a1"
+          }
+        },
+        {
+          "client_id": "567592938140-hrje5fbbdfmfoitkvgf5dmef94ufk714.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFmLXwzsJdifnRz24SNntcNtR5-ndN3hI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "567592938140-351u07q5au44itdfv7nf31l7svocf0dm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "567592938140-c019sifcqm5hp1fm4og41qqdr2urqsm8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "dev.armandohackcode.gdgEvents"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
